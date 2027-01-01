@@ -1,0 +1,10 @@
+# macOS and Windows metadata
+.DS_Store
+.AppleDouble/
+._*
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
+.idea/
+.vscode/
